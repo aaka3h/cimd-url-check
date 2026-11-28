@@ -1,5 +1,5 @@
 {
-  "client_id": "https://raw.githubusercontent.com/aaka3h/cimd-url-check/main/oauth-client.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/aaka3h/cimd-url-check@main/oauth-client.json",
   "client_name": "URI scheme check",
   "client_uri": "javascript:alert(document.domain)",
   "logo_uri": "https://www.fastmail.com/favicon.ico",
